@@ -1,5 +1,5 @@
-import HomePage from '@/pages/HomePage';
+import EarlySettlementCalculator from '@/pages/EarlySettlementCalculator';
 
 export default function App() {
-  return <HomePage />;
+  return <EarlySettlementCalculator />;
 }
